@@ -33,9 +33,9 @@ crate-type = ["cdylib"]
 bytes = "1.12.1"
 ext-php-rs = "=0.16.4"
 futures = "0.3.34"
-iggy = { git = "https://github.com/apache/iggy.git", rev = "d7286eb03197e2e1bbe724ee804da6372c926d0b" }
-iggy_binary_protocol = { git = "https://github.com/apache/iggy.git", rev = "d7286eb03197e2e1bbe724ee804da6372c926d0b" }
-iggy_common = { git = "https://github.com/apache/iggy.git", rev = "d7286eb03197e2e1bbe724ee804da6372c926d0b" }
+iggy = { git = "https://github.com/apache/iggy.git", rev = "b27a93b09648c1ddc42830a775b5737977c4b242" }
+iggy_binary_protocol = { git = "https://github.com/apache/iggy.git", rev = "b27a93b09648c1ddc42830a775b5737977c4b242" }
+iggy_common = { git = "https://github.com/apache/iggy.git", rev = "b27a93b09648c1ddc42830a775b5737977c4b242" }
 libc = "0.2.191"
 serde_json = "1.0.154"
 tokio = "1.54.1"
